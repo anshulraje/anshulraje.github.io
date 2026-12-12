@@ -68,7 +68,7 @@
           <a href="#contact" class="btn btn-solid">Get in touch</a>
           <a href="https://linkedin.com/in/anshulraje" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
           <a href="https://github.com/anshulraje" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-          <a href="assets/resumes/resume-nov-2026.pdf" target="_blank" class="btn btn-outline">Résumé</a>
+          <a href="assets/resumes/resume-dec-2026.pdf" target="_blank" class="btn btn-outline">Résumé</a>
         </div>
       </div>
       <div class="hero-photo">
@@ -193,9 +193,75 @@
       <div class="exp-list card-list">
 
         <div class="exp-item card-item reveal">
+          <div class="exp-when">Nov — Dec 2026</div>
+          <div>
+            <div class="exp-org">Perception-Guided RL for Quadrotor Window Racing<span class="org-links"><a
+                href="https://youtu.be/TrGzKU0yAQ4" target="_blank" rel="noopener" class="org-link">Video</a><a
+                href="assets/rl-window-racing/rl-window-racing-report.pdf" target="_blank" rel="noopener"
+                class="org-link">Report</a></span></div>
+            <p class="exp-role">Perception · reinforcement learning · aerial autonomy</p>
+            <p class="exp-desc">
+              Racing a Crazyflie out and back through four windows with a PPO policy that never sees
+              images: YOLO26n-pose corner detections fitted with an upright gate model locate the racing
+              windows, a RANSAC plane fit on the depth image finds an opening of unknown shape and rejects
+              the smaller decoy holes, and every detection is fused into a world-frame belief that the
+              policy flies on. Trained in a batched PyTorch simulator stepping 4096 drones in about 2 ms,
+              with dynamics fitted to 53 Vicon flights, the racer completed the course
+              hardware-in-the-loop in 11.33 s on the fastest lap.
+            </p>
+            <div class="tags">
+              <span class="tag">Reinforcement Learning</span>
+              <span class="tag">PPO</span>
+              <span class="tag">Sim-to-Real Transfer</span>
+              <span class="tag">System Identification</span>
+              <span class="tag">Domain Randomization</span>
+              <span class="tag">Keypoint Detection</span>
+              <span class="tag">Gauss-Newton Optimization</span>
+              <span class="tag">RGB-D Perception</span>
+              <span class="tag">RANSAC Plane Fitting</span>
+              <span class="tag">Distance Transform</span>
+              <span class="tag">Belief Tracking</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Hardware-in-the-Loop</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item card-item reveal">
+          <div class="exp-when">Nov — Dec 2026</div>
+          <div>
+            <div class="exp-org">Autonomous Refueling of Lunar Vehicles with a Mobile Manipulator<span class="org-links"><a
+                href="https://youtu.be/4AloveAzeEw" target="_blank" rel="noopener" class="org-link">Video</a><a
+                href="assets/lunar-refueling/lunar-refueling-report.pdf" target="_blank" rel="noopener"
+                class="org-link">Report</a></span></div>
+            <p class="exp-role">Visual servoing · RGB-D perception · manipulation</p>
+            <p class="exp-desc">
+              A ten-step connect-and-disconnect refueling cycle on a Kinova Gen3 Lite with only a wrist
+              RealSense D405 and no force sensing: ArUco tags locate the dock and the pipe, a RANSAC plane
+              fit on the dock face gives the port's insertion axis, and position-based visual servoing
+              inserts the pipe into a receptor with 2.5 mm radial clearance, advancing only while the
+              lateral error stays small, before seating a 30 degree bayonet lock. Over 40 hardware trials
+              it localized and grasped the pipe every time, completing 16 of 20 cycles on the 80 mm pipe
+              and 13 of 20 on the 60 mm pipe.
+            </p>
+            <div class="tags">
+              <span class="tag">PBVS</span>
+              <span class="tag">Hand-Eye Calibration</span>
+              <span class="tag">ArUco Marker Detection</span>
+              <span class="tag">PnP</span>
+              <span class="tag">RGB-D Perception</span>
+              <span class="tag">RANSAC Plane Fitting</span>
+              <span class="tag">Peg-in-Hole Insertion</span>
+              <span class="tag">MoveIt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item card-item reveal">
           <div class="exp-when">Nov 2026</div>
           <div>
             <div class="exp-org">Monocular Optical-Flow Gap Detection for Quadrotor Flight<span class="org-links"><a
+                href="https://youtu.be/nCMqNOmZ01E" target="_blank" rel="noopener" class="org-link">Video</a><a
                 href="assets/gap-detection/gap-detection-report.pdf" target="_blank" rel="noopener"
                 class="org-link">Report</a></span></div>
             <p class="exp-role">Perception · optical flow · aerial autonomy</p>
